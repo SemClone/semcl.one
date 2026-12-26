@@ -372,7 +372,7 @@ Visit the [project website](https://semcl.one) for more information, or explore 
 
 ## License
 
-Copyright © 2026 SEMCL.ONE by AInvirion""".format(
+Copyright © 2026 SEMCL.ONE by Xpertians""".format(
         len(components),
         total_ready,
         total_dev

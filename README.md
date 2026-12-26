@@ -53,4 +53,4 @@ Visit the [project website](https://semcl.one) for more information, or explore 
 
 ## License
 
-Copyright © 2026 SEMCL.ONE by AInvirion
+Copyright © 2026 SEMCL.ONE by Xpertians
