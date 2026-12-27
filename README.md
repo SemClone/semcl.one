@@ -31,7 +31,7 @@
 | **VulnQ**<br/>*Lightweight, multi-source vulnerability query tool that consolidates security data from OSV.dev, GitHub Advisory, and NIST NVD using PURLs, CPE strings, and file hashes* | 2.0.1 | Apache-2.0 | ✅ Ready | [GitHub](https://github.com/SemClone/vulnq) · [PyPI](https://pypi.org/project/vulnq/) |
 | **OSPAC**<br/>*Open Source Policy as Code - policy engine with declarative, data-driven compliance logic defined in versionable policy files* | 1.9.4 | Apache-2.0 | ✅ Ready | [GitHub](https://github.com/SemClone/ospac) · [PyPI](https://pypi.org/project/ospac/) |
 | **OSSBOMer**<br/>*Profile-driven SBOM validation, conformance and license policy for SPDX and CycloneDX, where each regulation is one YAML profile and every rule cites the clause it comes from* | 2.4.2 | Apache-2.0 | ✅ Ready | [GitHub](https://github.com/SemClone/ossbomer) · [PyPI](https://pypi.org/project/ossbomer/) |
-| **SUPHM**<br/>*Supply chain health metrics: analyses OSS package health, maintainer burnout and supply-chain risk* | 0.5.0 | AGPL-3.0 | ✅ Ready | [PyPI](https://pypi.org/project/suphm/) |
+| **SUPHM**<br/>*Supply chain health metrics: analyzes OSS package health, maintainer burnout and supply-chain risk* | 0.5.0 | AGPL-3.0 | ✅ Ready | [PyPI](https://pypi.org/project/suphm/) |
 
 ---
 
